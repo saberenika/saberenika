@@ -1,4 +1,4 @@
-# Samuel Aberenika
+# Hi, I'm Samuel Aberenika 👋
 
 <p>
   <a href="https://linkedin.com/in/samuelaberenika"><img src="https://img.shields.io/badge/LinkedIn-samuelaberenika-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
