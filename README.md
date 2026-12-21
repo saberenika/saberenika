@@ -80,7 +80,7 @@ I'm looking for a 2027 placement or internship in cloud/DevOps, software enginee
   <a href="https://samsitestudios.me"><img src="assets/work-samsitestudio.webp" width="100%" alt="SamSiteStudio website with a 3D carousel of client homepages"></a>
   <p><b>SamSiteStudio</b> · <a href="https://samsitestudios.me">visit</a><br>
   My web studio. Every page is built for one business from that business's own public listing and its own photographs: twenty one-page preview sites are live, alongside client sites. The aim was to show a finished page before asking for the job, so the owner can see their own business online first.</p>
-  <p><sub>HTML · CSS · JavaScript · Vercel</sub></p>
+  <p><sub>Next.js · React · Tailwind · Vercel</sub></p>
 </td>
 <td width="50%" valign="top">
   <p><b>Also on GitHub</b></p>
