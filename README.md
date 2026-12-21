@@ -44,9 +44,23 @@ I'm looking for a 2027 placement or internship in cloud/DevOps, software enginee
 
 ---
 
-### Technical projects
+### Selected work
 
 <table>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://github.com/samuelaberenika/reel2text"><img src="assets/term-reel2text.webp" width="100%" alt="Terminal output from reel2text downloading a YouTube video, its audio and its thumbnail in one command"></a>
+  <p><b>reel2text</b> · <a href="https://github.com/samuelaberenika/reel2text/releases">v1.0.5</a> · <a href="https://github.com/samuelaberenika/reel2text">code</a><br>
+  A command line tool that turns an Instagram Reel, TikTok, X video or YouTube video or Short into a transcript on your own machine, and can download the video, the audio or the thumbnail instead. The aim was to take the transcription sites, queues, ads and character caps out of a job that should only take one command. The run above is a <b>213s</b> YouTube video: a <b>33.9 MB</b> mp4, a <b>5.3 MB</b> mp3 and its cover image, in one go. Music-only videos get flagged, not guessed. It also runs as an Instagram DM bot that answers with the transcript in the same thread.</p>
+  <p><sub>Python · yt-dlp · ffmpeg · faster-whisper · CLI · Meta webhooks</sub></p>
+</td>
+<td width="50%" valign="top">
+  <a href="https://aihub-sw.vercel.app"><img src="assets/work-aihub.webp" width="100%" alt="AI Hub South West dashboard for matching a business problem to local experts"></a>
+  <p><b>AI Hub South West</b> · <a href="https://aihub-sw.vercel.app">live</a> · <a href="https://github.com/samuelaberenika/aihub-sw">code</a><br>
+  A platform for matching businesses in the South West with verified local AI expertise. A business writes its problem in plain English and the platform turns that into a shortlist of people who can help. It is the COMP2003 team project, where I led the AI and engineering work: the matching flow, the data layer and the screens it runs on.</p>
+  <p><sub>Next.js · TypeScript · Tailwind · Postgres</sub></p>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
   <a href="https://phishfree-delta.vercel.app"><img src="assets/work-phishfree.webp" width="100%" alt="PhishFree training interface for spotting phishing emails"></a>
@@ -55,61 +69,27 @@ I'm looking for a 2027 placement or internship in cloud/DevOps, software enginee
   <p><sub>JavaScript · CSS · browser local storage · no backend</sub></p>
 </td>
 <td width="50%" valign="top">
-  <a href="https://aihub-sw.vercel.app/dashboard"><img src="assets/work-aihub.webp" width="100%" alt="AI Hub South West dashboard for matching a business problem to local experts"></a>
-  <p><b>AI Hub South West</b> · <a href="https://aihub-sw.vercel.app">live</a> · <a href="https://github.com/samuelaberenika/aihub-sw">code</a><br>
-  A platform for matching businesses in the South West with verified local AI expertise. A business writes its problem in plain English and the platform turns that into a shortlist of people who can help. It is the COMP2003 team project, where I led the AI and engineering work: the matching flow, the data layer and the screens it runs on.</p>
-  <p><sub>Next.js · TypeScript · Tailwind · Postgres</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/samuelaberenika/reel2text"><img src="assets/term-reel2text.webp" width="100%" alt="Terminal output from reel2text transcribing an Instagram Reel"></a>
-  <p><b>reel2text</b> · <a href="https://github.com/samuelaberenika/reel2text">code</a><br>
-  A command line tool that turns an Instagram Reel or TikTok into a transcript on your own machine. The aim was to take the transcription sites, queues, ads and character caps out of a job that should only take one command. The run above is a <b>59.1s</b> Reel, <b>179 words</b>, decoded in <b>62.6s</b> on one CPU core. Videos with no speech in them get flagged instead of guessed at.</p>
-  <p><sub>Python · yt-dlp · ffmpeg · faster-whisper · CLI</sub></p>
-</td>
-<td width="50%" valign="top">
-  <a href="https://github.com/samuelaberenika/Blogsta-Cloner"><img src="assets/term-blogsta.webp" width="100%" alt="Terminal output from running Blogsta-Cloner to generate a podcast RSS feed"></a>
-  <p><b>Blogsta-Cloner</b> · <a href="https://github.com/samuelaberenika/Blogsta-Cloner">code</a><br>
-  A GitHub Action that turns a <code>feed.yaml</code> into a valid podcast RSS feed on every push. The aim was to publish a podcast by editing YAML, without a CMS and without hand written XML. It generates the feed for my own podcast, <a href="https://samuelaberenika.github.io/Blogsta/">Blogsta</a>, which is served from GitHub Pages.</p>
-  <p><sub>Python · GitHub Actions · Docker · XML and RSS</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://mealsonwheels.vercel.app"><img src="assets/work-mealsonwheels.webp" width="100%" alt="MealsOnWheels beneficiary registration page for the Saint Vincent de Paul Society"></a>
-  <p><b>MealsOnWheels</b> · <a href="https://mealsonwheels.vercel.app">live</a> · <a href="https://github.com/samuelaberenika/mealsonwheels">code</a><br>
-  A registration platform for the Saint Vincent de Paul Society's meal programme. The aim was to move beneficiary and partner registration, application review and approvals off paper and into one place the team could keep on top of.</p>
-  <p><sub>HTML · CSS · JavaScript · serverless deploy</sub></p>
-</td>
-<td width="50%" valign="top">
-  <a href="https://quickhomesearch.vercel.app"><img src="assets/work-quickhomesearch.webp" width="100%" alt="Quick Home Search search page with results beside a map"></a>
-  <p><b>Quick Home Search</b> · <a href="https://quickhomesearch.vercel.app">live</a> (passcode gated) · <a href="https://github.com/samuelaberenika/quickhomesearch">code</a><br>
-  Search UK accommodation by area (hotels, apartments, hostels and guest houses), then open the booking site with your dates filled in. The aim was to skip the tab hopping between listing sites and maps. It finds places over OpenStreetMap, so there is no scraping, no API keys and no listings database to keep fresh.</p>
-  <p><sub>TypeScript · Next.js · OpenStreetMap</sub></p>
-</td>
-</tr>
-</table>
-
-<p align="center"><sub>Also: <b>Shared Office Booking</b>, an Android app written in Java and XML where managers book rooms and approve requests while employees find free rooms and book or cancel their own. Coursework project, repo kept private.</sub></p>
-
----
-
-### Client work
-
-Sites I designed and built for organisations and small businesses, from the page structure through to the deploy.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://famas-website-kappa.vercel.app"><img src="assets/client-famas.webp" width="100%" alt="FAMAS Geoservices Solutions CIC website"></a>
-  <p><b>FAMAS Geoservices Solutions CIC</b> · <a href="https://famas-website-kappa.vercel.app">visit</a><br>
-  Training, field trips and consultancy for geoscientists. The aim was to explain what the organisation offers and take a visitor from a course or a trip through to an enquiry. There is a trips and events section, an EN/FR/PT language switch (a placeholder for now, with no translated pages yet), and social embeds that ask before they track.</p>
-</td>
-<td width="50%" valign="top">
   <a href="https://www.plymouthjollofkitchen.org/"><img src="assets/client-jollof.webp" width="100%" alt="Plymouth Jollof Kitchen website"></a>
   <p><b>Plymouth Jollof Kitchen</b> · <a href="https://www.plymouthjollofkitchen.org/">visit</a><br>
   A West African kitchen in Devon. The aim was to put the menu, gallery and reviews in one place and give people a way to book for events and catering, instead of calling the kitchen during service.</p>
+  <p><sub>React · TypeScript · Vercel</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <a href="https://samsitestudios.me"><img src="assets/work-samsitestudio.webp" width="100%" alt="SamSiteStudio website with a 3D carousel of client homepages"></a>
+  <p><b>SamSiteStudio</b> · <a href="https://samsitestudios.me">visit</a><br>
+  My web studio. Every page is built for one business from that business's own public listing and its own photographs: twenty one-page preview sites are live, alongside client sites. The aim was to show a finished page before asking for the job, so the owner can see their own business online first.</p>
+  <p><sub>HTML · CSS · JavaScript · Vercel</sub></p>
+</td>
+<td width="50%" valign="top">
+  <p><b>Also on GitHub</b></p>
+  <p><sub>
+  <a href="https://quickhomesearch.vercel.app">Quick Home Search</a>: UK accommodation search over OpenStreetMap. TypeScript, Next.js.<br>
+  <a href="https://mealsonwheels.vercel.app">MealsOnWheels</a>: registration platform for a meal programme. HTML, CSS, JavaScript.<br>
+  <a href="https://github.com/samuelaberenika/Blogsta-Cloner">Blogsta-Cloner</a>: a GitHub Action that builds a podcast RSS feed from YAML. Python, Docker.<br>
+  <b>Shared Office Booking</b>: an Android app in Java and XML for booking shared rooms (repo private).
+  </sub></p>
 </td>
 </tr>
 </table>
@@ -120,3 +100,10 @@ Sites I designed and built for organisations and small businesses, from the page
 
 - **AWS Certified Cloud Practitioner** (Amazon Web Services)
 - **Career Essentials in GitHub Professional Certificate** (GitHub)
+
+---
+
+<p align="center">
+  <a href="https://samsitestudios.me"><img src="https://img.shields.io/badge/Portfolio-samsitestudios.me-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio at samsitestudios.me"></a>
+  <a href="https://linkedin.com/in/samuelaberenika"><img src="https://img.shields.io/badge/LinkedIn-samuelaberenika-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
+</p>
