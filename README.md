@@ -51,13 +51,13 @@ I'm looking for a 2027 placement or internship in cloud/DevOps, software enginee
 <td width="50%" valign="top">
   <a href="https://github.com/samuelaberenika/reel2text"><img src="assets/term-reel2text.webp" width="100%" alt="Terminal output from reel2text downloading a YouTube video, its audio and its thumbnail in one command"></a>
   <p><b>reel2text</b> · <a href="https://github.com/samuelaberenika/reel2text/releases">v1.0.5</a> · <a href="https://github.com/samuelaberenika/reel2text">code</a><br>
-  A command line tool that turns an Instagram Reel, TikTok, X video or YouTube video or Short into a transcript on your own machine, and can download the video, the audio or the thumbnail instead. The aim was to take the transcription sites, queues, ads and character caps out of a job that should only take one command. The run above is a <b>213s</b> YouTube video: a <b>33.9 MB</b> mp4, a <b>5.3 MB</b> mp3 and its cover image, in one go. Music-only videos get flagged, not guessed. It also runs as an Instagram DM bot that answers with the transcript in the same thread.</p>
+  A command line tool that turns an Instagram Reel, TikTok, X video or YouTube video or Short into a transcript on your own machine, and can download the video, the audio or the thumbnail instead. The aim was to take the transcription sites, queues, ads and character caps out of a job that should only take one command. 
   <p><sub>Python · yt-dlp · ffmpeg · faster-whisper · CLI · Meta webhooks</sub></p>
 </td>
 <td width="50%" valign="top">
   <a href="https://aihub-sw.vercel.app"><img src="assets/work-aihub.webp" width="100%" alt="AI Hub South West dashboard for matching a business problem to local experts"></a>
   <p><b>AI Hub South West</b> · <a href="https://aihub-sw.vercel.app">live</a> · <a href="https://github.com/samuelaberenika/aihub-sw">code</a><br>
-  A platform for matching businesses in the South West with verified local AI expertise. A business writes its problem in plain English and the platform turns that into a shortlist of people who can help. It is the COMP2003 team project, where I led the AI and engineering work: the matching flow, the data layer and the screens it runs on.</p>
+  A platform for matching businesses in the South West with verified local AI expertise. A business writes its problem in plain English and the platform turns that into a shortlist of people who can help. It is the team project, where I led the AI and engineering work: the matching flow, the data layer and the screens it runs on.</p>
   <p><sub>Next.js · TypeScript · Tailwind · Postgres</sub></p>
 </td>
 </tr>
@@ -66,7 +66,7 @@ I'm looking for a 2027 placement or internship in cloud/DevOps, software enginee
   <a href="https://phishfree-delta.vercel.app"><img src="assets/work-phishfree.webp" width="100%" alt="PhishFree training interface for spotting phishing emails"></a>
   <p><b>PhishFree</b> · <a href="https://phishfree-delta.vercel.app">live</a> · <a href="https://github.com/samuelaberenika/phishfree">code</a><br>
   A phishing awareness trainer that runs in the browser. The aim was to make the training something you practise instead of read: <b>41</b> real world emails across <b>4</b> attack categories and <b>3</b> difficulty levels, an explanation after every decision, and a score out of 500.</p>
-  <p><sub>JavaScript · CSS · browser local storage · no backend</sub></p>
+  <p><sub>JavaScript · CSS · browser local storage</sub></p>
 </td>
 <td width="50%" valign="top">
   <a href="https://www.plymouthjollofkitchen.org/"><img src="assets/client-jollof.webp" width="100%" alt="Plymouth Jollof Kitchen website"></a>
@@ -79,13 +79,13 @@ I'm looking for a 2027 placement or internship in cloud/DevOps, software enginee
 <td width="50%" valign="top">
   <a href="https://samsitestudios.me"><img src="assets/work-samsitestudio.webp" width="100%" alt="SamSiteStudio homepage with the headline A proper website for your business and three client site previews"></a>
   <p><b>SamSiteStudio</b> · <a href="https://samsitestudios.me">visit</a><br>
-  My web studio. Every page is built for one business from that business's own public listing and its own photographs: twenty one-page preview sites are live, alongside client sites. The aim was to show a finished page before asking for the job, so the owner can see their own business online first.</p>
+  My web studio.</p>
   <p><sub>Next.js · React · Tailwind · Vercel</sub></p>
 </td>
 <td width="50%" valign="top">
   <p><b>Also on GitHub</b></p>
   <p><sub>
-  <a href="https://quickhomesearch.vercel.app">Quick Home Search</a>: UK accommodation search over OpenStreetMap. TypeScript, Next.js.<br>
+  <a href="https://quickhomesearch.vercel.app">Quick Home Search</a>: A UK accommodation search tool over OpenStreetMap. TypeScript, Next.js.<br>
   <a href="https://mealsonwheels.vercel.app">MealsOnWheels</a>: registration platform for a meal programme. HTML, CSS, JavaScript.<br>
   <a href="https://github.com/samuelaberenika/Blogsta-Cloner">Blogsta-Cloner</a>: a GitHub Action that builds a podcast RSS feed from YAML. Python, Docker.<br>
   <b>Shared Office Booking</b>: an Android app in Java and XML for booking shared rooms (repo private).
