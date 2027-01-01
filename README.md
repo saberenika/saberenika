@@ -13,7 +13,7 @@ My core stack is Python, TypeScript and SQL, with Docker and PostgreSQL behind i
 
 If any of the work below is close to what your team does, I'd be glad to talk.
 
-### The whole profile as a metro map
+### My profile as a metro map
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="assets/metro-map-light.svg" />
