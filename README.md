@@ -128,15 +128,6 @@ Hermes (agent harness) · Hugging Face · Nous Portal · OpenAI-compatible APIs 
 
 ---
 
-### Commit activity
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=saberenika&mode=light&v=2027-01-01" />
-  <img src="https://www.gitskins.com/api/section/metro-log?username=saberenika&mode=dark&v=2027-01-01" width="100%" alt="The last 26 weeks of my commit activity, with the current streak and the year to date" />
-</picture>
-
----
-
 <p align="center">
   <a href="https://samsitestudios.me"><img src="https://img.shields.io/badge/Portfolio-samsitestudios.me-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio at samsitestudios.me"></a>
   <a href="https://linkedin.com/in/samuelaberenika"><img src="https://img.shields.io/badge/LinkedIn-samuelaberenika-0A66C2?style=for-the-badge" alt="LinkedIn profile"></a>
