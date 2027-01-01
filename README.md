@@ -5,11 +5,13 @@
   <img src="https://img.shields.io/badge/United_Kingdom-14B8A6?style=flat-square&logo=googlemaps&logoColor=white" alt="United Kingdom">
 </p>
 
-I'm a Computer Science student at the University of Plymouth, working across software and cloud engineering, with website work on the side.
+I'm a second-year Computer Science student at the University of Plymouth, looking for a 2027 software engineering placement. My direction is back-end and platform engineering.
 
 I like problems where the software is quiet and does its job: the kind of thing that books a room, holds a record, publishes a feed, or pulls the words out of a video so nobody has to copy them out by hand. I build them end to end, from the data model and the interface through to the deploy, and I care about the details that decide whether someone can actually use it.
 
-I'm looking for a 2027 placement or internship in software engineering, or in cloud and platform work. If any of the work below is close to what your team does, I'd be glad to talk.
+My core stack is Python, TypeScript and SQL, with Docker and PostgreSQL behind it. I'm an AWS Certified Cloud Practitioner.
+
+If any of the work below is close to what your team does, I'd be glad to talk.
 
 ### The whole profile as a metro map
 
