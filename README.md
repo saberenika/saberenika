@@ -1,8 +1,9 @@
 # Hi, I'm Samuel Aberenika 👋
+---
 
-<p>
-  <a href="https://linkedin.com/in/samuelaberenika"><img src="https://img.shields.io/badge/LinkedIn-samuelaberenika-0A66C2?style=flat-square" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/United_Kingdom-14B8A6?style=flat-square&logo=googlemaps&logoColor=white" alt="United Kingdom">
+<p align="center">
+  <a href="https://samsitestudios.me"><img src="https://img.shields.io/badge/Portfolio-samsitestudios.me-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio at samsitestudios.me"></a>
+  <a href="https://linkedin.com/in/samuelaberenika"><img src="https://img.shields.io/badge/LinkedIn-samuelaberenika-0A66C2?style=for-the-badge" alt="LinkedIn profile"></a>
 </p>
 
 I'm a second-year Computer Science student at the University of Plymouth, looking for a 2027 software engineering placement. My direction is back-end and platform engineering.
@@ -120,10 +121,3 @@ Hermes (agent harness) · Hugging Face · Nous Portal · OpenAI-compatible APIs 
 
 - **AWS Certified Cloud Practitioner** (Amazon Web Services)
 - **Career Essentials in GitHub Professional Certificate** (GitHub)
-
----
-
-<p align="center">
-  <a href="https://samsitestudios.me"><img src="https://img.shields.io/badge/Portfolio-samsitestudios.me-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio at samsitestudios.me"></a>
-  <a href="https://linkedin.com/in/samuelaberenika"><img src="https://img.shields.io/badge/LinkedIn-samuelaberenika-0A66C2?style=for-the-badge" alt="LinkedIn profile"></a>
-</p>
