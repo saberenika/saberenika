@@ -90,18 +90,18 @@ Hermes (agent harness) · Hugging Face · Nous Portal · OpenAI-compatible APIs 
 <tr>
 <td width="33%" valign="top">
 <h3><a href="https://github.com/saberenika/reel2text">reel2text</a></h3>
-<p>Turns an Instagram Reel, TikTok, X or YouTube video into a transcript on your own machine, and can pull the video, audio or thumbnail instead. Built to take the transcription sites, queues and character caps out of a one-command job.</p>
 <p><sub>Python · yt-dlp · ffmpeg · faster-whisper · CLI</sub></p>
+<p>Turns an Instagram Reel, TikTok, X or YouTube video into a transcript on your own machine, and can pull the video, audio or thumbnail instead. Built to take the transcription sites, queues and character caps out of a one-command job.</p>
 </td>
 <td width="33%" valign="top">
 <h3><a href="https://github.com/saberenika/phishfree">phishfree</a></h3>
-<p>A phishing awareness trainer that runs in the browser, built so the training is practised rather than read: 41 real world emails across 4 attack categories and 3 difficulty levels, an explanation after every decision, and a score out of 500.</p>
 <p><sub>TypeScript · React · GitHub Actions</sub></p>
+<p>A phishing awareness trainer that runs in the browser, built so the training is practised rather than read: 41 real world emails across 4 attack categories and 3 difficulty levels, an explanation after every decision, and a score out of 500.</p>
 </td>
 <td width="33%" valign="top">
 <h3><a href="https://github.com/saberenika/mealsonwheels">mealsonwheels</a></h3>
-<p>Registration platform for a meal assistance programme. Three containerised services behind PostgreSQL with a health-gated startup, multi-stage Dockerfiles and a two-job CI pipeline running typechecks and pytest.</p>
 <p><sub>TypeScript · Python · PostgreSQL · Docker</sub></p>
+<p>Registration platform for a meal assistance programme. Three containerised services behind PostgreSQL with a health-gated startup, multi-stage Dockerfiles and a two-job CI pipeline running typechecks and pytest.</p>
 </td>
 </tr>
 </table>
