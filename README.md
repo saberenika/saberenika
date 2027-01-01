@@ -69,13 +69,9 @@ Hermes (agent harness) · Hugging Face · Nous Portal · OpenAI-compatible APIs 
 <table width="100%">
 <tr>
 <td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=saberenika&repos=saberenika%2Fsero%2Csaberenika%2Freel2text%2Csaberenika%2Fphishfree%2Csaberenika%2Fmealsonwheels&theme=github-dark&v=2027-01-01&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=saberenika&repos=saberenika%2Fsero%2Csaberenika%2Freel2text%2Csaberenika%2Fphishfree%2Csaberenika%2Fmealsonwheels&theme=github-dark&v=2027-01-01&mode=dark" width="100%" alt="Four repositories with their descriptions, languages and last update: sero, reel2text, phishfree and mealsonwheels" />
-</picture>
+<a href="https://sero-samuelaberenikas-projects.vercel.app"><img src="assets/work-sero.webp" width="100%" alt="sero landing page showing the AI text detector with its benchmark score and scan panel"></a>
 </td>
 <td width="42%" valign="top">
-<a href="https://sero-samuelaberenikas-projects.vercel.app"><img src="assets/work-sero.webp" width="100%" alt="sero landing page showing the AI text detector with its benchmark score and scan panel"></a>
 <h3><a href="https://github.com/saberenika/sero">sero</a></h3>
 <p>An open source AI text detector and humanizer. It scores a piece of writing, shows which sentences read as AI and why, then rewrites them. <a href="https://sero-samuelaberenikas-projects.vercel.app">Live here</a>.</p>
 <p>The decision worth pointing at is running detection on a local ONNX model rather than a paid API. It is slower and long scans needed a job-and-poll pattern so they would not die at the request timeout, but it means the whole thing runs on one machine at no cost per request.</p>
