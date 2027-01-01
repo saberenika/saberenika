@@ -25,8 +25,6 @@ I'm looking for a 2027 placement or internship in software engineering, or in cl
   <img src="https://www.gitskins.com/api/section/metro-stack?username=saberenika&mode=dark&v=2027-01-01" width="100%" alt="What my repositories are made of by line count: TypeScript, Python, CSS and HTML" />
 </picture>
 
-<sub>What the repositories are actually made of, by line count. That counts bytes rather than ability, so the tools listed below are the fuller picture: it cannot see SQL, Docker, Postgres or AWS, because those are not counted as lines of code.</sub>
-
 **Languages**
 
 <p>
