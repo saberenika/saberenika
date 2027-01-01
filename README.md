@@ -77,6 +77,7 @@ Hermes (agent harness) · Hugging Face · Nous Portal · OpenAI-compatible APIs 
 </picture>
 </td>
 <td width="42%" valign="top">
+<a href="https://sero-samuelaberenikas-projects.vercel.app"><img src="assets/work-sero.webp" width="100%" alt="sero landing page showing the AI text detector with its benchmark score and scan panel"></a>
 <h3><a href="https://github.com/saberenika/sero">sero</a></h3>
 <p>An open source AI text detector and humanizer. It scores a piece of writing, shows which sentences read as AI and why, then rewrites them. <a href="https://sero-samuelaberenikas-projects.vercel.app">Live here</a>.</p>
 <p>The decision worth pointing at is running detection on a local ONNX model rather than a paid API. It is slower and long scans needed a job-and-poll pattern so they would not die at the request timeout, but it means the whole thing runs on one machine at no cost per request.</p>
@@ -89,16 +90,19 @@ Hermes (agent harness) · Hugging Face · Nous Portal · OpenAI-compatible APIs 
 <table width="100%">
 <tr>
 <td width="33%" valign="top">
+<img src="assets/term-reel2text.webp" width="100%" alt="Terminal output from reel2text downloading a video, its audio and its thumbnail in one command">
 <h3><a href="https://github.com/saberenika/reel2text">reel2text</a></h3>
 <p><sub>Python · yt-dlp · ffmpeg · faster-whisper · CLI</sub></p>
 <p>Turns an Instagram Reel, TikTok, X or YouTube video into a transcript on your own machine, and can pull the video, audio or thumbnail instead. Built to take the transcription sites, queues and character caps out of a one-command job.</p>
 </td>
 <td width="33%" valign="top">
+<img src="assets/work-phishfree.webp" width="100%" alt="PhishFree training interface for spotting phishing emails">
 <h3><a href="https://github.com/saberenika/phishfree">phishfree</a></h3>
 <p><sub>TypeScript · React · GitHub Actions</sub></p>
 <p>A phishing awareness trainer that runs in the browser, built so the training is practised rather than read: 41 real world emails across 4 attack categories and 3 difficulty levels, an explanation after every decision, and a score out of 500.</p>
 </td>
 <td width="33%" valign="top">
+<img src="assets/work-mealsonwheels.webp" width="100%" alt="MealsOnWheels registration interface for a meal assistance programme">
 <h3><a href="https://github.com/saberenika/mealsonwheels">mealsonwheels</a></h3>
 <p><sub>TypeScript · Python · PostgreSQL · Docker</sub></p>
 <p>Registration platform for a meal assistance programme. Three containerised services behind PostgreSQL with a health-gated startup, multi-stage Dockerfiles and a two-job CI pipeline running typechecks and pytest.</p>
