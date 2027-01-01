@@ -96,7 +96,7 @@ Hermes (agent harness) · Hugging Face · Nous Portal · OpenAI-compatible APIs 
 <p>A phishing awareness trainer that runs in the browser, built so the training is practised rather than read: 41 real world emails across 4 attack categories and 3 difficulty levels, an explanation after every decision, and a score out of 500.</p>
 </td>
 <td width="33%" valign="top">
-<img src="assets/work-mealsonwheels.webp?v=2027-01-01" width="100%" alt="MealsOnWheels landing page: a hot meal brought to the door, with buttons to register someone or track an application">
+<img src="assets/work-mealsonwheels.webp?v=2027-01-01b" width="100%" alt="MealsOnWheels landing page: a hot meal brought to the door, with buttons to register someone or track an application">
 <h3><a href="https://github.com/saberenika/mealsonwheels">mealsonwheels</a></h3>
 <p><sub>TypeScript · Python · PostgreSQL · Docker</sub></p>
 <p>Registration platform for a meal assistance programme. Three containerised services behind PostgreSQL with a health-gated startup, multi-stage Dockerfiles and a two-job CI pipeline running typechecks and pytest.</p>
