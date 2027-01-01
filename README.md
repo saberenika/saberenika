@@ -68,54 +68,45 @@ Hermes (agent harness) · Hugging Face · Nous Portal · OpenAI-compatible APIs 
 
 ### Selected work
 
-<table>
+<table width="100%">
 <tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/saberenika/reel2text"><img src="assets/term-reel2text.webp" width="100%" alt="Terminal output from reel2text downloading a YouTube video, its audio and its thumbnail in one command"></a>
-  <p><b>reel2text</b> · <a href="https://github.com/saberenika/reel2text/releases">v1.0.5</a> · <a href="https://github.com/saberenika/reel2text">code</a><br>
-  A command line tool that turns an Instagram Reel, TikTok, X video or YouTube video or Short into a transcript on your own machine, and can download the video, the audio or the thumbnail instead. The aim was to take the transcription sites, queues, ads and character caps out of a job that should only take one command. </p>
-  <p><sub>Python · yt-dlp · ffmpeg · faster-whisper · CLI · Meta webhooks</sub></p>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=saberenika&repos=saberenika%2Fsero%2Csaberenika%2Freel2text%2Csaberenika%2Fphishfree%2Csaberenika%2Fmealsonwheels&theme=github-dark&v=2027-01-01&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=saberenika&repos=saberenika%2Fsero%2Csaberenika%2Freel2text%2Csaberenika%2Fphishfree%2Csaberenika%2Fmealsonwheels&theme=github-dark&v=2027-01-01&mode=dark" width="100%" alt="Four repositories with their descriptions, languages and last update: sero, reel2text, phishfree and mealsonwheels" />
+</picture>
 </td>
-<td width="50%" valign="top">
-  <a href="https://sero-samuelaberenikas-projects.vercel.app"><img src="assets/work-sero.webp" width="100%" alt="sero landing page showing the AI text detector with a benchmark score of 0.958 and its scan panel"></a>
-  <p><b>sero</b> · <a href="https://sero-samuelaberenikas-projects.vercel.app">live</a> · <a href="https://github.com/saberenika/sero">code</a><br>
-  An open source AI text detector and humanizer. The aim was to make detection something you can check rather than take on trust: it shows which sentences read as AI, explains why, and can rewrite them, all on your own machine at no cost per scan. The scan engine is being ported to Rust alongside the Python reference so the two can be tested for parity.</p>
-  <p><sub>Next.js · TypeScript · Python · Rust · ONNX · Docker</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://aihub-sw.vercel.app"><img src="assets/work-aihub.webp" width="100%" alt="AI Hub South West dashboard for matching a business problem to local experts"></a>
-  <p><b>AI Hub South West</b> · <a href="https://aihub-sw.vercel.app">live</a> · <a href="https://github.com/saberenika/aihub-sw">code</a><br>
-  A platform for matching businesses in the South West with verified local AI expertise. A business writes its problem in plain English and the platform turns that into a shortlist of people who can help. It is the team project, where I led the AI and engineering work: the matching flow, the data layer and the screens it runs on.</p>
-  <p><sub>Next.js · TypeScript · Tailwind · Postgres</sub></p>
-</td>
-<td width="50%" valign="top">
-  <a href="https://phishfree-delta.vercel.app"><img src="assets/work-phishfree.webp" width="100%" alt="PhishFree training interface for spotting phishing emails"></a>
-  <p><b>PhishFree</b> · <a href="https://phishfree-delta.vercel.app">live</a> · <a href="https://github.com/saberenika/phishfree">code</a><br>
-  A phishing awareness trainer that runs in the browser. The aim was to make the training something you practise instead of read: <b>41</b> real world emails across <b>4</b> attack categories and <b>3</b> difficulty levels, an explanation after every decision, and a score out of 500.</p>
-  <p><sub>JavaScript · CSS · browser local storage</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://www.plymouthjollofkitchen.org/"><img src="assets/client-jollof.webp" width="100%" alt="Plymouth Jollof Kitchen website"></a>
-  <p><b>Plymouth Jollof Kitchen</b> · <a href="https://www.plymouthjollofkitchen.org/">visit</a><br>
-  A West African kitchen in Devon. The aim was to put the menu, gallery and reviews in one place and give people a way to book for events and catering, instead of calling the kitchen during service.</p>
-  <p><sub>React · TypeScript · Vercel</sub></p>
-</td>
-<td width="50%" valign="top">
-  <p><b>Also on GitHub</b></p>
-  <p><sub>
-  <a href="https://mealsonwheels.vercel.app">MealsOnWheels</a>: registration platform for a meal programme, three containerised services behind Postgres with a health-gated startup and a two-job CI pipeline. TypeScript, Python, Docker.<br>
-  <a href="https://quickhomesearch.vercel.app">Quick Home Search</a>: A UK accommodation search tool over OpenStreetMap. TypeScript, Next.js.<br>
-  <a href="https://github.com/saberenika/Blogsta-Cloner">Blogsta-Cloner</a>: a GitHub Action that builds a podcast RSS feed from YAML. Python, Docker.<br>
-  <a href="https://samsitestudios.me">SamSiteStudio</a>: my web studio, and how most of the client work above started. Next.js, Tailwind.<br>
-  <b>Shared Office Booking</b>: an Android app in Java and XML for booking shared rooms (repo private).
-  </sub></p>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/saberenika/sero">sero</a></h3>
+<p>An open source AI text detector and humanizer. It scores a piece of writing, shows which sentences read as AI and why, then rewrites them. <a href="https://sero-samuelaberenikas-projects.vercel.app">Live here</a>.</p>
+<p>The decision worth pointing at is running detection on a local ONNX model rather than a paid API. It is slower and long scans needed a job-and-poll pattern so they would not die at the request timeout, but it means the whole thing runs on one machine at no cost per request.</p>
+<p><sub>Next.js · TypeScript · Python · Rust · ONNX</sub></p>
+<p><a href="https://github.com/saberenika/sero">Read the repository &#8594;</a></p>
 </td>
 </tr>
 </table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/saberenika/reel2text">reel2text</a></h3>
+<p>Turns an Instagram Reel, TikTok, X or YouTube video into a transcript on your own machine, and can pull the video, audio or thumbnail instead. Built to take the transcription sites, queues and character caps out of a one-command job.</p>
+<p><sub>Python · yt-dlp · ffmpeg · faster-whisper · CLI</sub></p>
+</td>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/saberenika/phishfree">phishfree</a></h3>
+<p>A phishing awareness trainer that runs in the browser, built so the training is practised rather than read: 41 real world emails across 4 attack categories and 3 difficulty levels, an explanation after every decision, and a score out of 500.</p>
+<p><sub>TypeScript · React · GitHub Actions</sub></p>
+</td>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/saberenika/mealsonwheels">mealsonwheels</a></h3>
+<p>Registration platform for a meal assistance programme. Three containerised services behind PostgreSQL with a health-gated startup, multi-stage Dockerfiles and a two-job CI pipeline running typechecks and pytest.</p>
+<p><sub>TypeScript · Python · PostgreSQL · Docker</sub></p>
+</td>
+</tr>
+</table>
+
+<p><b>Also on GitHub</b>: <a href="https://aihub-sw.vercel.app">AI Hub South West</a> (team project, matching businesses with local AI expertise) · <a href="https://quickhomesearch.vercel.app">Quick Home Search</a> (UK accommodation search over OpenStreetMap) · <a href="https://github.com/saberenika/cobalt.app">cobalt.app</a> (desktop port) · <a href="https://github.com/saberenika/Blogsta-Cloner">Blogsta-Cloner</a> (podcast feed from YAML) · <a href="https://samsitestudios.me">SamSiteStudio</a> (my web studio).</p>
 
 ---
 
