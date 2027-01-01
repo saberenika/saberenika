@@ -14,8 +14,8 @@ I'm looking for a 2027 placement or internship in software engineering, or in cl
 ### The whole profile as a metro map
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/metro-map-light.png" />
-  <img src="assets/metro-map-dark.png" width="100%" alt="My repositories drawn as a metro map, one line per language and one stop per project" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/metro-map-light.svg" />
+  <img src="assets/metro-map-dark.svg" width="100%" alt="My repositories drawn as a metro map, one line per language and one stop per project" />
 </picture>
 
 ### Tech stack
