@@ -22,11 +22,6 @@ If any of the work below is close to what your team does, I'd be glad to talk.
 
 ### Tech stack
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=saberenika&mode=light&v=2027-01-01" />
-  <img src="https://www.gitskins.com/api/section/metro-stack?username=saberenika&mode=dark&v=2027-01-01" width="100%" alt="What my repositories are made of by line count: TypeScript, Python, CSS and HTML" />
-</picture>
-
 **Languages**
 
 <p>
