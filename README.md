@@ -26,8 +26,15 @@ If any of the work below is close to what your team does, I'd be glad to talk.
 **Languages**
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Ctypescript%2Crust%2Cc%2Cbash%2Cjavascript&theme=light" />
-  <img src="https://skillicons.dev/icons?i=python%2Ctypescript%2Crust%2Cc%2Cbash%2Cjavascript&theme=dark" alt="Python, TypeScript, Rust, C, Bash, JavaScript" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Ctypescript%2Cjavascript%2Crust%2Cbash%2Cc&theme=light" />
+  <img src="https://skillicons.dev/icons?i=python%2Ctypescript%2Cjavascript%2Crust%2Cbash%2Cc&theme=dark" alt="Python, TypeScript, JavaScript, Rust, Bash, C" />
+</picture>
+
+**Backend and data**
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi%2Cnodejs%2Cpostgres%2Csqlite&theme=light" />
+  <img src="https://skillicons.dev/icons?i=fastapi%2Cnodejs%2Cpostgres%2Csqlite&theme=dark" alt="FastAPI, Node.js, PostgreSQL, SQLite" />
 </picture>
 
 **Frontend and mobile**
@@ -37,18 +44,11 @@ If any of the work below is close to what your team does, I'd be glad to talk.
   <img src="https://skillicons.dev/icons?i=nextjs%2Creact%2Ctailwind%2Ccss%2Chtml%2Cflutter&theme=dark" alt="Next.js, React, Tailwind CSS, CSS, HTML, Flutter" />
 </picture>
 
-**Backend and data**
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Cfastapi%2Cpostgres%2Csqlite&theme=light" />
-  <img src="https://skillicons.dev/icons?i=nodejs%2Cfastapi%2Cpostgres%2Csqlite&theme=dark" alt="Node.js, FastAPI, PostgreSQL, SQLite" />
-</picture>
-
 **Cloud, DevOps and tooling**
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws%2Cdocker%2Cgithubactions%2Cvercel%2Clinux%2Cgit&theme=light" />
-  <img src="https://skillicons.dev/icons?i=aws%2Cdocker%2Cgithubactions%2Cvercel%2Clinux%2Cgit&theme=dark" alt="AWS, Docker, GitHub Actions, Vercel, Linux, Git" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws%2Cdocker%2Clinux%2Cgithubactions%2Cgit%2Cvercel&theme=light" />
+  <img src="https://skillicons.dev/icons?i=aws%2Cdocker%2Clinux%2Cgithubactions%2Cgit%2Cvercel&theme=dark" alt="AWS, Docker, Linux, GitHub Actions, Git, Vercel" />
 </picture>
 
 **AI tooling**
