@@ -41,8 +41,8 @@ If any of the work below is close to what your team does, I'd be glad to talk.
 <tr>
   <td width="26%" valign="middle"><b>Backend and data</b></td>
   <td width="74%" valign="middle"><picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi%2Cnodejs%2Cpostgres%2Csqlite&theme=light" />
-    <img src="https://skillicons.dev/icons?i=fastapi%2Cnodejs%2Cpostgres%2Csqlite&theme=dark" alt="FastAPI, Node.js, PostgreSQL, SQLite" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/backend-stack-light.png?v=1" />
+    <img src="assets/backend-stack-dark.png?v=1" width="217" height="48" alt="FastAPI, Node.js, PostgreSQL, SQLite" />
   </picture></td>
 </tr>
 <tr>
