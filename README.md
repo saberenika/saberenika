@@ -25,36 +25,31 @@ If any of the work below is close to what your team does, I'd be glad to talk.
 
 **Languages**
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL">
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,typescript,rust,c,bash,javascript&theme=light" />
+  <img src="https://skillicons.dev/icons?i=python,typescript,rust,c,bash,javascript&theme=dark" alt="Python, TypeScript, Rust, C, Bash, JavaScript" />
+</picture>
 
-**Frameworks and libraries**
+**Frontend and mobile**
 
-<p>
-  <img src="https://img.shields.io/badge/Next.js-0B0F14?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js">
-  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs,react,tailwind,css,html,flutter&theme=light" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,css,html,flutter&theme=dark" alt="Next.js, React, Tailwind CSS, CSS, HTML, Flutter" />
+</picture>
 
-**Data, cloud and tooling**
+**Backend and data**
 
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/AWS_Certified-232F3E?style=flat-square" alt="AWS Certified Cloud Practitioner">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Vercel-0B0F14?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,sqlite&theme=light" />
+  <img src="https://skillicons.dev/icons?i=nodejs,fastapi,postgres,sqlite&theme=dark" alt="Node.js, FastAPI, PostgreSQL, SQLite" />
+</picture>
+
+**Cloud, DevOps and tooling**
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,docker,githubactions,vercel,linux,git&theme=light" />
+  <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,vercel,linux,git&theme=dark" alt="AWS, Docker, GitHub Actions, Vercel, Linux, Git" />
+</picture>
 
 **AI tooling**
 
