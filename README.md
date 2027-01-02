@@ -32,6 +32,13 @@ If any of the work below is close to what your team does, I'd be glad to talk.
   </picture></td>
 </tr>
 <tr>
+  <td width="26%" valign="middle"><b>Cloud, DevOps and tooling</b></td>
+  <td width="74%" valign="middle"><picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws%2Cdocker%2Clinux%2Cgithubactions%2Cgit%2Cvercel&theme=light" />
+    <img src="https://skillicons.dev/icons?i=aws%2Cdocker%2Clinux%2Cgithubactions%2Cgit%2Cvercel&theme=dark" alt="AWS, Docker, Linux, GitHub Actions, Git, Vercel" />
+  </picture></td>
+</tr>
+<tr>
   <td width="26%" valign="middle"><b>Backend and data</b></td>
   <td width="74%" valign="middle"><picture>
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi%2Cnodejs%2Cpostgres%2Csqlite&theme=light" />
@@ -43,13 +50,6 @@ If any of the work below is close to what your team does, I'd be glad to talk.
   <td width="74%" valign="middle"><picture>
     <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs%2Creact%2Ctailwind%2Ccss%2Chtml%2Cflutter&theme=light" />
     <img src="https://skillicons.dev/icons?i=nextjs%2Creact%2Ctailwind%2Ccss%2Chtml%2Cflutter&theme=dark" alt="Next.js, React, Tailwind CSS, CSS, HTML, Flutter" />
-  </picture></td>
-</tr>
-<tr>
-  <td width="26%" valign="middle"><b>Cloud, DevOps and tooling</b></td>
-  <td width="74%" valign="middle"><picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws%2Cdocker%2Clinux%2Cgithubactions%2Cgit%2Cvercel&theme=light" />
-    <img src="https://skillicons.dev/icons?i=aws%2Cdocker%2Clinux%2Cgithubactions%2Cgit%2Cvercel&theme=dark" alt="AWS, Docker, Linux, GitHub Actions, Git, Vercel" />
   </picture></td>
 </tr>
 <tr>
