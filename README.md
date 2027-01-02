@@ -34,8 +34,8 @@ If any of the work below is close to what your team does, I'd be glad to talk.
 <tr>
   <td width="26%" valign="middle"><b>Cloud, DevOps and tooling</b></td>
   <td width="74%" valign="middle"><picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws%2Cdocker%2Clinux%2Cgithubactions%2Cgit%2Cvercel&theme=light" />
-    <img src="https://skillicons.dev/icons?i=aws%2Cdocker%2Clinux%2Cgithubactions%2Cgit%2Cvercel&theme=dark" alt="AWS, Docker, Linux, GitHub Actions, Git, Vercel" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/cloud-stack-light.png?v=1" />
+    <img src="assets/cloud-stack-dark.png?v=1" width="329" height="48" alt="AWS, Docker, Linux, GitHub Actions, Git, Vercel" />
   </picture></td>
 </tr>
 <tr>
