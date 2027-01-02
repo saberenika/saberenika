@@ -54,7 +54,10 @@ If any of the work below is close to what your team does, I'd be glad to talk.
 </tr>
 <tr>
   <td width="26%" valign="middle"><b>AI tooling</b></td>
-  <td width="74%" valign="middle">Hermes (agent harness) · Hugging Face · Nous Portal · OpenAI-compatible APIs · Whisper</td>
+  <td width="74%" valign="middle"><picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/ai-stack-light.png" />
+    <img src="assets/ai-stack-dark.png" width="160" height="48" alt="Hermes, Hugging Face, Whisper" />
+  </picture></td>
 </tr>
 </table>
 
